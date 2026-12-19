@@ -1,0 +1,82 @@
+[
+  {
+    "id": "0001",
+    "nombre": "Camiseta básica de algodón",
+    "precio": 10.99,
+    "unidades": 45,
+    "descripcion": "Camiseta de algodón de manga corta en color blanco.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0002",
+    "nombre": "Pantalón vaquero slim fit",
+    "precio": 24.50,
+    "unidades": 28,
+    "descripcion": "Pantalón vaquero de corte slim en color azul.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0003",
+    "nombre": "Vestido midi estampado",
+    "precio": 18.75,
+    "unidades": 16,
+    "descripcion": "Vestido midi con estampado floral y manga corta.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0004",
+    "nombre": "Chaqueta acolchada",
+    "precio": 32.00,
+    "unidades": 12,
+    "descripcion": "Chaqueta acolchada ligera con cierre frontal.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0005",
+    "nombre": "Jersey de punto",
+    "precio": 15.25,
+    "unidades": 34,
+    "descripcion": "Jersey de punto de cuello redondo en color beige.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0006",
+    "nombre": "Zapatillas deportivas",
+    "precio": 27.90,
+    "unidades": 21,
+    "descripcion": "Zapatillas deportivas con cierre de cordones.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0007",
+    "nombre": "Bolso bandolera",
+    "precio": 21.40,
+    "unidades": 9,
+    "descripcion": "Bolso bandolera pequeño con correa ajustable.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0008",
+    "nombre": "Sudadera con capucha",
+    "precio": 12.60,
+    "unidades": 38,
+    "descripcion": "Sudadera de algodón con capucha y bolsillo delantero.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0009",
+    "nombre": "Falda plisada",
+    "precio": 29.99,
+    "unidades": 14,
+    "descripcion": "Falda plisada de largo midi en color negro.",
+    "disponibilidad": true
+  },
+  {
+    "id": "0010",
+    "nombre": "Camisa de lino",
+    "precio": 16.80,
+    "unidades": 25,
+    "descripcion": "Camisa de lino de manga larga en color azul claro.",
+    "disponibilidad": true
+  }
+]
